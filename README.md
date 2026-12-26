@@ -2,19 +2,30 @@
 
 I like building small, useful web apps. Here are a few things I made.
 
-## Skill Swap
+## 🗣️ Skill Swap
 
-A web app where people teach each other skills, one for one. You teach guitar, someone else teaches video editing. Nobody pays money.
-
-![Skill Swap home page](https://raw.githubusercontent.com/jay200626/skill-swap/main/docs/screenshots/home.png)
-
-- **What it does:** users add skills they can teach and want to learn. The app shows full matches (both directions match) and partial matches, then lets users send, accept or decline swap requests. After a request is accepted, both people see each other's email.
-- **How I built it:** Next.js 15 (App Router, server actions) and SQLite. Matching is a small function in `lib/match.js`. I also wrote a seed script with example users so the matching can be seen right away.
-- **Built:** 2026
+A web app where people teach each other skills, one for one — you teach guitar, someone else teaches video editing, and nobody pays money. Built with Next.js 15 and SQLite.
 
 [Code](https://github.com/jay200626/skill-swap) · [Screenshots](https://github.com/jay200626/skill-swap#what-it-does)
 
-## Other projects
+## 💰 Expense Tracker
 
-- [Nammabus](https://github.com/jay200626/nammabus): a Bengaluru BMTC live-bus tracking prototype. Find buses, view live predictions, and save your everyday commute.
-- [VoiceShield](https://github.com/jay200626/voiceshield): an AI deepfake voice detector for voice-cloning scam prevention.
+A no-sign-up web app to track income and expenses, with a spending-by-category chart — everything is saved in your browser. Built with vanilla HTML, CSS and JavaScript.
+
+[Code](https://github.com/jay200626/expense-tracker) · [Live demo](https://jay200626.github.io/expense-tracker)
+
+## 🚌 Nammabus
+
+A Bengaluru BMTC live-bus tracking prototype — find buses, view live arrival predictions, and save your everyday commute. Built with TypeScript.
+
+[Code](https://github.com/jay200626/nammabus)
+
+## 🛡️ VoiceShield
+
+An AI deepfake voice detector for voice-cloning scam prevention — 98.4% accuracy on 12,470 clips from 64 TTS systems. Built with Python.
+
+[Code](https://github.com/jay200626/voiceshield)
+
+---
+
+🌱 Currently learning JavaScript and web development. Open to web development internships (Bengaluru / remote).
