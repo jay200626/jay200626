@@ -28,4 +28,4 @@ An AI deepfake voice detector for voice-cloning scam prevention — 98.4% accura
 
 ---
 
-🌱 Currently learning JavaScript and web development. Open to web development internships (Bengaluru / remote).
+🌱 Currently learning JavaScript and web development. Open to internships (Bengaluru / remote).
