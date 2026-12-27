@@ -6,7 +6,7 @@ I like building small, useful web apps. Here are a few things I made.
 
 A web app where people teach each other skills, one for one — you teach guitar, someone else teaches video editing, and nobody pays money. Built with Next.js 15 and SQLite.
 
-[Code](https://github.com/jay200626/skill-swap) · [Screenshots](https://github.com/jay200626/skill-swap#what-it-does)
+[Code](https://github.com/jay200626/skill-swap) · [Live Demo](https://jay200626.github.io/skill-swap/) · [Screenshots](https://github.com/jay200626/skill-swap#what-it-does)
 
 ## 💰 Expense Tracker
 
@@ -24,7 +24,7 @@ A Bengaluru BMTC live-bus tracking prototype — find buses, view live arrival p
 
 An AI deepfake voice detector for voice-cloning scam prevention — 98.4% accuracy on 12,470 clips from 64 TTS systems. Built with Python.
 
-[Code](https://github.com/jay200626/voiceshield)
+[Code](https://github.com/jay200626/voiceshield) · [Live Demo](https://jay200626.github.io/voiceshield/)
 
 ---
 
