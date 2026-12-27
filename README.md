@@ -18,7 +18,7 @@ A no-sign-up web app to track income and expenses, with a spending-by-category c
 
 A Bengaluru BMTC live-bus tracking prototype — find buses, view live arrival predictions, and save your everyday commute. Built with TypeScript.
 
-[Code](https://github.com/jay200626/nammabus)
+[Code](https://github.com/jay200626/nammabus) · [Live Demo](https://jay200626.github.io/nammabus/)
 
 ## 🛡️ VoiceShield
 
